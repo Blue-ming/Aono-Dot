@@ -4,19 +4,21 @@
 
 ## 1. 选择喜欢的版本
 
-| 原版 · Aono | 圣诞版 · Aono Christmas | 日常版 · Aono Daily |
+| 原版 · Aono | 圣诞版 · Aono Christmas | 眼镜版 · Aono Glasses |
 | :---: | :---: | :---: |
-| [![白色针织衫原版](avatars/Aono.png)](avatars/Aono.png) | [![圣诞帽和红围巾](avatars/Aono-Christmas.png)](avatars/Aono-Christmas.png) | [![米色毛衣日常版](avatars/Aono-Daily.png)](avatars/Aono-Daily.png) |
-| [打开原版 PNG](avatars/Aono.png) | [打开圣诞版 PNG](avatars/Aono-Christmas.png) | [打开日常版 PNG](avatars/Aono-Daily.png) |
+| [![白色针织衫原版](avatars/Aono.png)](avatars/Aono.png) | [![圣诞帽和红围巾](avatars/Aono-Christmas.png)](avatars/Aono-Christmas.png) | [![戴圆框眼镜的爱音](avatars/Aono-Daily.png)](avatars/Aono-Daily.png) |
+| [打开原版 PNG](avatars/Aono.png) | [打开圣诞版 PNG](avatars/Aono-Christmas.png) | [打开眼镜版 PNG](avatars/Aono-Daily.png) |
+
+眼镜版在所有动作和视线方向中都保留圆框眼镜。为兼容旧链接，文件名沿用 `Aono-Daily.png`。
 
 点击图片进入 GitHub 文件页，选择 **Download raw file** 下载原图。每张图都是一整套动作，包含待机、奔跑、挥手和视线变化等画面。请保留完整的透明 PNG（1536 × 2288 像素，8 列 × 11 行），不要截图或裁成单个人物。
 
 ## 2. 把图片和指令发给 Dot
 
-打开支持自定义宠物的 Dot 对话，附上刚下载的 PNG。以日常版为例，复制下面这段话，和图片一起发送。
+打开支持自定义宠物的 Dot 对话，附上刚下载的 PNG。以眼镜版为例，复制下面这段话，和图片一起发送。
 
 ```text
-请用我上传的这张完整动作表创建一个自定义宠物，命名为 Aono Daily。
+请用我上传的这张完整动作表创建一个自定义宠物，命名为 Aono Glasses。
 保留图里的服装、表情、动作和透明背景，直接使用原图，不要重新绘制。
 创建后请选中它作为你当前的头像和动态人物，保留我已有的其他版本。
 ```
@@ -41,4 +43,4 @@
 
 - **创建成功后仍显示旧形象？** 请让 Dot 确认当前选中的宠物名称。如果新版本已经存在，直接切换即可。
 - **上传后提示图片尺寸或背景有问题？** 回到 [avatars 文件夹](avatars/)，重新下载完整 PNG，以文件形式发送，避免聊天软件压缩图片或丢失透明背景。
-- **只想替换已有版本？** 附上新动作表，并明确指定要替换的名字，例如“请用这张动作表更新已有的 Aono Daily，更新后选中它，其他版本保持不变。”
+- **只想替换已有版本？** 附上新动作表，并明确指定要替换的名字，例如“请用这张动作表更新已有的 Aono Glasses，更新后选中它，其他版本保持不变。”
