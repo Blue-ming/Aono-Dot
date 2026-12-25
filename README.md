@@ -2,6 +2,12 @@
 
 想让 Dot 换上千早爱音的形象？选一张下方的动作表，把完整的 PNG 文件发给 Dot，再把对应的指令一起发过去。
 
+## 制作灵感与动作彩蛋
+
+这次给爱音做桌面形象时，我参考了动画 OP 里她新换上的那套常服。动画里有几个小细节我特别喜欢，也把它们做进了动作表里：招牌的「猫猫嘴」、有点小尴尬时的神情，还有弹吉他时跟着节奏摇头晃脑的样子。
+
+**眼镜版**里我还藏了两个彩蛋：打招呼时的「Ciallo～(∠・ω< )⌒★」动作，以及模仿永雏塔菲的「唐笑」。做这些表情的时候，爱音也一直戴着那副圆框眼镜。
+
 ## 1. 选择喜欢的版本
 
 | 原版 · Aono | 圣诞版 · Aono Christmas | 眼镜版 · Aono Glasses |
@@ -9,7 +15,7 @@
 | [![白色针织衫原版](avatars/Aono.png)](avatars/Aono.png) | [![圣诞帽和红围巾](avatars/Aono-Christmas.png)](avatars/Aono-Christmas.png) | [![戴圆框眼镜的爱音](avatars/Aono-Daily.png)](avatars/Aono-Daily.png) |
 | [打开原版 PNG](avatars/Aono.png) | [打开圣诞版 PNG](avatars/Aono-Christmas.png) | [打开眼镜版 PNG](avatars/Aono-Daily.png) |
 
-眼镜版在所有动作和视线方向中都保留圆框眼镜。为兼容旧链接，文件名沿用 `Aono-Daily.png`。
+为兼容旧链接，眼镜版的文件名沿用 `Aono-Daily.png`。
 
 点击图片进入 GitHub 文件页，选择 **Download raw file** 下载原图。每张图都是一整套动作，包含待机、奔跑、挥手和视线变化等画面。请保留完整的透明 PNG（1536 × 2288 像素，8 列 × 11 行），不要截图或裁成单个人物。
 
